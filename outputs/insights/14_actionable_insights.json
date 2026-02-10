@@ -1,0 +1,32 @@
+{
+  "top_win_rate_killers": [
+    {
+      "factor": "Industry",
+      "value": "EdTech",
+      "win_rate": 44.153225806451616,
+      "impact": "Win rate 44.2% below average"
+    },
+    {
+      "factor": "Region",
+      "value": "North America",
+      "win_rate": 44.794188861985475,
+      "impact": "Win rate 44.8% below average"
+    }
+  ],
+  "top_win_rate_drivers": [
+    {
+      "factor": "Industry",
+      "value": "FinTech",
+      "win_rate": 47.705442902881536,
+      "impact": "Win rate 47.7% above average"
+    },
+    {
+      "factor": "Region",
+      "value": "India",
+      "win_rate": 45.72317262830482,
+      "impact": "Win rate 45.7% above average"
+    }
+  ],
+  "segment_insights": {},
+  "rep_recommendations": []
+}

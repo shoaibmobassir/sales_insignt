@@ -1,0 +1,58 @@
+{
+  "total_deals": 5000,
+  "date_range": {
+    "start": "2023-01-01 00:00:00",
+    "end": "2024-03-26 00:00:00"
+  },
+  "outcomes": {
+    "Lost": 2737,
+    "Won": 2263
+  },
+  "win_rate": 0.4526,
+  "missing_values": {
+    "deal_id": 0,
+    "created_date": 0,
+    "closed_date": 0,
+    "sales_rep_id": 0,
+    "industry": 0,
+    "region": 0,
+    "product_type": 0,
+    "lead_source": 0,
+    "deal_stage": 0,
+    "deal_amount": 0,
+    "sales_cycle_days": 0,
+    "outcome": 0,
+    "created_year": 0,
+    "created_quarter": 0,
+    "created_year_quarter": 0,
+    "created_month": 0,
+    "created_year_month": 0,
+    "deal_size_category": 0,
+    "sales_cycle_category": 0,
+    "outcome_binary": 0,
+    "days_to_close": 0
+  },
+  "columns": [
+    "deal_id",
+    "created_date",
+    "closed_date",
+    "sales_rep_id",
+    "industry",
+    "region",
+    "product_type",
+    "lead_source",
+    "deal_stage",
+    "deal_amount",
+    "sales_cycle_days",
+    "outcome",
+    "created_year",
+    "created_quarter",
+    "created_year_quarter",
+    "created_month",
+    "created_year_month",
+    "deal_size_category",
+    "sales_cycle_category",
+    "outcome_binary",
+    "days_to_close"
+  ]
+}

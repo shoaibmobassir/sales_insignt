@@ -1,0 +1,55 @@
+# SkyGeni Sales Intelligence Configuration
+
+data:
+  input_file: "data/skygeni_sales_data.csv"
+  date_columns:
+    - created_date
+    - closed_date
+
+analysis:
+  # Time periods for analysis
+  quarters_to_analyze: 4
+  comparison_periods: 2
+  
+  # Win rate thresholds
+  win_rate_threshold_low: 0.40
+  win_rate_threshold_high: 0.60
+  
+  # Deal size categories (in USD)
+  deal_size_buckets:
+    small: 10000
+    medium: 50000
+    large: 100000
+  
+  # Sales cycle categories (in days)
+  sales_cycle_buckets:
+    fast: 30
+    medium: 60
+    slow: 90
+
+modeling:
+  # Random seed for reproducibility
+  random_seed: 42
+  
+  # Train/test split
+  test_size: 0.2
+  
+  # Model parameters
+  logistic_regression:
+    max_iter: 1000
+    penalty: "l2"
+    C: 1.0
+  
+  random_forest:
+    n_estimators: 100
+    max_depth: 10
+    min_samples_split: 20
+
+outputs:
+  insights_dir: "outputs/insights"
+  models_dir: "outputs/models"
+  visualizations_dir: "outputs/visualizations"
+
+mlflow:
+  tracking_uri: "file:./mlruns"
+  experiment_name: "skygeni_win_rate_analysis"

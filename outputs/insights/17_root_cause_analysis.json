@@ -1,0 +1,1508 @@
+{
+  "analysis_date": "2026-02-10T11:25:52.816078",
+  "best_model": "Decision Tree",
+  "feature_level_analysis": {
+    "deal_amount": {
+      "feature": "deal_amount",
+      "importance_score": 0.2828271139750136,
+      "win_rate_by_value": {},
+      "impact_on_outcome": "unknown",
+      "recommendation": ""
+    },
+    "sales_cycle_days": {
+      "feature": "sales_cycle_days",
+      "importance_score": 0.20242919885603775,
+      "win_rate_by_value": [
+        {
+          "sales_cycle_days": 81,
+          "total_deals": 44,
+          "won_deals": 28,
+          "win_rate": 0.6363636363636364,
+          "loss_rate": 0.36363636363636365
+        },
+        {
+          "sales_cycle_days": 27,
+          "total_deals": 38,
+          "won_deals": 24,
+          "win_rate": 0.631578947368421,
+          "loss_rate": 0.368421052631579
+        },
+        {
+          "sales_cycle_days": 70,
+          "total_deals": 40,
+          "won_deals": 25,
+          "win_rate": 0.625,
+          "loss_rate": 0.375
+        },
+        {
+          "sales_cycle_days": 117,
+          "total_deals": 44,
+          "won_deals": 27,
+          "win_rate": 0.6136363636363636,
+          "loss_rate": 0.38636363636363635
+        },
+        {
+          "sales_cycle_days": 12,
+          "total_deals": 46,
+          "won_deals": 27,
+          "win_rate": 0.5869565217391305,
+          "loss_rate": 0.4130434782608695
+        },
+        {
+          "sales_cycle_days": 16,
+          "total_deals": 36,
+          "won_deals": 21,
+          "win_rate": 0.5833333333333334,
+          "loss_rate": 0.41666666666666663
+        },
+        {
+          "sales_cycle_days": 56,
+          "total_deals": 45,
+          "won_deals": 26,
+          "win_rate": 0.5777777777777777,
+          "loss_rate": 0.4222222222222223
+        },
+        {
+          "sales_cycle_days": 108,
+          "total_deals": 28,
+          "won_deals": 16,
+          "win_rate": 0.5714285714285714,
+          "loss_rate": 0.4285714285714286
+        },
+        {
+          "sales_cycle_days": 11,
+          "total_deals": 37,
+          "won_deals": 21,
+          "win_rate": 0.5675675675675675,
+          "loss_rate": 0.43243243243243246
+        },
+        {
+          "sales_cycle_days": 21,
+          "total_deals": 46,
+          "won_deals": 26,
+          "win_rate": 0.5652173913043478,
+          "loss_rate": 0.4347826086956522
+        },
+        {
+          "sales_cycle_days": 109,
+          "total_deals": 52,
+          "won_deals": 29,
+          "win_rate": 0.5576923076923077,
+          "loss_rate": 0.4423076923076923
+        },
+        {
+          "sales_cycle_days": 61,
+          "total_deals": 45,
+          "won_deals": 25,
+          "win_rate": 0.5555555555555556,
+          "loss_rate": 0.4444444444444444
+        },
+        {
+          "sales_cycle_days": 58,
+          "total_deals": 49,
+          "won_deals": 27,
+          "win_rate": 0.5510204081632653,
+          "loss_rate": 0.44897959183673475
+        },
+        {
+          "sales_cycle_days": 30,
+          "total_deals": 46,
+          "won_deals": 25,
+          "win_rate": 0.5434782608695652,
+          "loss_rate": 0.4565217391304348
+        },
+        {
+          "sales_cycle_days": 24,
+          "total_deals": 46,
+          "won_deals": 25,
+          "win_rate": 0.5434782608695652,
+          "loss_rate": 0.4565217391304348
+        },
+        {
+          "sales_cycle_days": 100,
+          "total_deals": 35,
+          "won_deals": 19,
+          "win_rate": 0.5428571428571428,
+          "loss_rate": 0.4571428571428572
+        },
+        {
+          "sales_cycle_days": 76,
+          "total_deals": 37,
+          "won_deals": 20,
+          "win_rate": 0.5405405405405406,
+          "loss_rate": 0.45945945945945943
+        },
+        {
+          "sales_cycle_days": 75,
+          "total_deals": 50,
+          "won_deals": 27,
+          "win_rate": 0.54,
+          "loss_rate": 0.45999999999999996
+        },
+        {
+          "sales_cycle_days": 50,
+          "total_deals": 56,
+          "won_deals": 30,
+          "win_rate": 0.5357142857142857,
+          "loss_rate": 0.4642857142857143
+        },
+        {
+          "sales_cycle_days": 19,
+          "total_deals": 43,
+          "won_deals": 23,
+          "win_rate": 0.5348837209302325,
+          "loss_rate": 0.4651162790697675
+        },
+        {
+          "sales_cycle_days": 44,
+          "total_deals": 55,
+          "won_deals": 29,
+          "win_rate": 0.5272727272727272,
+          "loss_rate": 0.4727272727272728
+        },
+        {
+          "sales_cycle_days": 45,
+          "total_deals": 42,
+          "won_deals": 22,
+          "win_rate": 0.5238095238095238,
+          "loss_rate": 0.47619047619047616
+        },
+        {
+          "sales_cycle_days": 110,
+          "total_deals": 44,
+          "won_deals": 23,
+          "win_rate": 0.5227272727272727,
+          "loss_rate": 0.4772727272727273
+        },
+        {
+          "sales_cycle_days": 73,
+          "total_deals": 48,
+          "won_deals": 25,
+          "win_rate": 0.5208333333333334,
+          "loss_rate": 0.47916666666666663
+        },
+        {
+          "sales_cycle_days": 119,
+          "total_deals": 35,
+          "won_deals": 18,
+          "win_rate": 0.5142857142857142,
+          "loss_rate": 0.48571428571428577
+        },
+        {
+          "sales_cycle_days": 77,
+          "total_deals": 41,
+          "won_deals": 21,
+          "win_rate": 0.5121951219512195,
+          "loss_rate": 0.4878048780487805
+        },
+        {
+          "sales_cycle_days": 74,
+          "total_deals": 51,
+          "won_deals": 26,
+          "win_rate": 0.5098039215686274,
+          "loss_rate": 0.4901960784313726
+        },
+        {
+          "sales_cycle_days": 15,
+          "total_deals": 51,
+          "won_deals": 26,
+          "win_rate": 0.5098039215686274,
+          "loss_rate": 0.4901960784313726
+        },
+        {
+          "sales_cycle_days": 103,
+          "total_deals": 51,
+          "won_deals": 26,
+          "win_rate": 0.5098039215686274,
+          "loss_rate": 0.4901960784313726
+        },
+        {
+          "sales_cycle_days": 18,
+          "total_deals": 46,
+          "won_deals": 23,
+          "win_rate": 0.5,
+          "loss_rate": 0.5
+        },
+        {
+          "sales_cycle_days": 85,
+          "total_deals": 32,
+          "won_deals": 16,
+          "win_rate": 0.5,
+          "loss_rate": 0.5
+        },
+        {
+          "sales_cycle_days": 26,
+          "total_deals": 38,
+          "won_deals": 19,
+          "win_rate": 0.5,
+          "loss_rate": 0.5
+        },
+        {
+          "sales_cycle_days": 36,
+          "total_deals": 32,
+          "won_deals": 16,
+          "win_rate": 0.5,
+          "loss_rate": 0.5
+        },
+        {
+          "sales_cycle_days": 23,
+          "total_deals": 42,
+          "won_deals": 21,
+          "win_rate": 0.5,
+          "loss_rate": 0.5
+        },
+        {
+          "sales_cycle_days": 92,
+          "total_deals": 34,
+          "won_deals": 17,
+          "win_rate": 0.5,
+          "loss_rate": 0.5
+        },
+        {
+          "sales_cycle_days": 37,
+          "total_deals": 32,
+          "won_deals": 16,
+          "win_rate": 0.5,
+          "loss_rate": 0.5
+        },
+        {
+          "sales_cycle_days": 89,
+          "total_deals": 55,
+          "won_deals": 27,
+          "win_rate": 0.4909090909090909,
+          "loss_rate": 0.509090909090909
+        },
+        {
+          "sales_cycle_days": 43,
+          "total_deals": 53,
+          "won_deals": 26,
+          "win_rate": 0.49056603773584906,
+          "loss_rate": 0.5094339622641509
+        },
+        {
+          "sales_cycle_days": 107,
+          "total_deals": 51,
+          "won_deals": 25,
+          "win_rate": 0.49019607843137253,
+          "loss_rate": 0.5098039215686274
+        },
+        {
+          "sales_cycle_days": 105,
+          "total_deals": 49,
+          "won_deals": 24,
+          "win_rate": 0.4897959183673469,
+          "loss_rate": 0.5102040816326531
+        },
+        {
+          "sales_cycle_days": 20,
+          "total_deals": 47,
+          "won_deals": 23,
+          "win_rate": 0.48936170212765956,
+          "loss_rate": 0.5106382978723405
+        },
+        {
+          "sales_cycle_days": 25,
+          "total_deals": 45,
+          "won_deals": 22,
+          "win_rate": 0.4888888888888889,
+          "loss_rate": 0.5111111111111111
+        },
+        {
+          "sales_cycle_days": 60,
+          "total_deals": 43,
+          "won_deals": 21,
+          "win_rate": 0.4883720930232558,
+          "loss_rate": 0.5116279069767442
+        },
+        {
+          "sales_cycle_days": 80,
+          "total_deals": 44,
+          "won_deals": 21,
+          "win_rate": 0.4772727272727273,
+          "loss_rate": 0.5227272727272727
+        },
+        {
+          "sales_cycle_days": 28,
+          "total_deals": 40,
+          "won_deals": 19,
+          "win_rate": 0.475,
+          "loss_rate": 0.525
+        },
+        {
+          "sales_cycle_days": 29,
+          "total_deals": 34,
+          "won_deals": 16,
+          "win_rate": 0.47058823529411764,
+          "loss_rate": 0.5294117647058824
+        },
+        {
+          "sales_cycle_days": 7,
+          "total_deals": 49,
+          "won_deals": 23,
+          "win_rate": 0.46938775510204084,
+          "loss_rate": 0.5306122448979591
+        },
+        {
+          "sales_cycle_days": 31,
+          "total_deals": 32,
+          "won_deals": 15,
+          "win_rate": 0.46875,
+          "loss_rate": 0.53125
+        },
+        {
+          "sales_cycle_days": 62,
+          "total_deals": 47,
+          "won_deals": 22,
+          "win_rate": 0.46808510638297873,
+          "loss_rate": 0.5319148936170213
+        },
+        {
+          "sales_cycle_days": 53,
+          "total_deals": 43,
+          "won_deals": 20,
+          "win_rate": 0.46511627906976744,
+          "loss_rate": 0.5348837209302326
+        },
+        {
+          "sales_cycle_days": 94,
+          "total_deals": 39,
+          "won_deals": 18,
+          "win_rate": 0.46153846153846156,
+          "loss_rate": 0.5384615384615384
+        },
+        {
+          "sales_cycle_days": 10,
+          "total_deals": 48,
+          "won_deals": 22,
+          "win_rate": 0.4583333333333333,
+          "loss_rate": 0.5416666666666667
+        },
+        {
+          "sales_cycle_days": 67,
+          "total_deals": 35,
+          "won_deals": 16,
+          "win_rate": 0.45714285714285713,
+          "loss_rate": 0.5428571428571429
+        },
+        {
+          "sales_cycle_days": 48,
+          "total_deals": 51,
+          "won_deals": 23,
+          "win_rate": 0.45098039215686275,
+          "loss_rate": 0.5490196078431373
+        },
+        {
+          "sales_cycle_days": 84,
+          "total_deals": 51,
+          "won_deals": 23,
+          "win_rate": 0.45098039215686275,
+          "loss_rate": 0.5490196078431373
+        },
+        {
+          "sales_cycle_days": 65,
+          "total_deals": 40,
+          "won_deals": 18,
+          "win_rate": 0.45,
+          "loss_rate": 0.55
+        },
+        {
+          "sales_cycle_days": 95,
+          "total_deals": 49,
+          "won_deals": 22,
+          "win_rate": 0.4489795918367347,
+          "loss_rate": 0.5510204081632653
+        },
+        {
+          "sales_cycle_days": 120,
+          "total_deals": 47,
+          "won_deals": 21,
+          "win_rate": 0.44680851063829785,
+          "loss_rate": 0.5531914893617021
+        },
+        {
+          "sales_cycle_days": 35,
+          "total_deals": 45,
+          "won_deals": 20,
+          "win_rate": 0.4444444444444444,
+          "loss_rate": 0.5555555555555556
+        },
+        {
+          "sales_cycle_days": 55,
+          "total_deals": 41,
+          "won_deals": 18,
+          "win_rate": 0.43902439024390244,
+          "loss_rate": 0.5609756097560976
+        },
+        {
+          "sales_cycle_days": 114,
+          "total_deals": 48,
+          "won_deals": 21,
+          "win_rate": 0.4375,
+          "loss_rate": 0.5625
+        },
+        {
+          "sales_cycle_days": 115,
+          "total_deals": 53,
+          "won_deals": 23,
+          "win_rate": 0.4339622641509434,
+          "loss_rate": 0.5660377358490566
+        },
+        {
+          "sales_cycle_days": 59,
+          "total_deals": 37,
+          "won_deals": 16,
+          "win_rate": 0.43243243243243246,
+          "loss_rate": 0.5675675675675675
+        },
+        {
+          "sales_cycle_days": 106,
+          "total_deals": 44,
+          "won_deals": 19,
+          "win_rate": 0.4318181818181818,
+          "loss_rate": 0.5681818181818181
+        },
+        {
+          "sales_cycle_days": 13,
+          "total_deals": 51,
+          "won_deals": 22,
+          "win_rate": 0.43137254901960786,
+          "loss_rate": 0.5686274509803921
+        },
+        {
+          "sales_cycle_days": 79,
+          "total_deals": 51,
+          "won_deals": 22,
+          "win_rate": 0.43137254901960786,
+          "loss_rate": 0.5686274509803921
+        },
+        {
+          "sales_cycle_days": 47,
+          "total_deals": 51,
+          "won_deals": 22,
+          "win_rate": 0.43137254901960786,
+          "loss_rate": 0.5686274509803921
+        },
+        {
+          "sales_cycle_days": 22,
+          "total_deals": 51,
+          "won_deals": 22,
+          "win_rate": 0.43137254901960786,
+          "loss_rate": 0.5686274509803921
+        },
+        {
+          "sales_cycle_days": 118,
+          "total_deals": 42,
+          "won_deals": 18,
+          "win_rate": 0.42857142857142855,
+          "loss_rate": 0.5714285714285714
+        },
+        {
+          "sales_cycle_days": 71,
+          "total_deals": 49,
+          "won_deals": 21,
+          "win_rate": 0.42857142857142855,
+          "loss_rate": 0.5714285714285714
+        },
+        {
+          "sales_cycle_days": 104,
+          "total_deals": 49,
+          "won_deals": 21,
+          "win_rate": 0.42857142857142855,
+          "loss_rate": 0.5714285714285714
+        },
+        {
+          "sales_cycle_days": 87,
+          "total_deals": 54,
+          "won_deals": 23,
+          "win_rate": 0.42592592592592593,
+          "loss_rate": 0.5740740740740741
+        },
+        {
+          "sales_cycle_days": 78,
+          "total_deals": 47,
+          "won_deals": 20,
+          "win_rate": 0.425531914893617,
+          "loss_rate": 0.574468085106383
+        },
+        {
+          "sales_cycle_days": 42,
+          "total_deals": 40,
+          "won_deals": 17,
+          "win_rate": 0.425,
+          "loss_rate": 0.575
+        },
+        {
+          "sales_cycle_days": 63,
+          "total_deals": 45,
+          "won_deals": 19,
+          "win_rate": 0.4222222222222222,
+          "loss_rate": 0.5777777777777777
+        },
+        {
+          "sales_cycle_days": 111,
+          "total_deals": 31,
+          "won_deals": 13,
+          "win_rate": 0.41935483870967744,
+          "loss_rate": 0.5806451612903225
+        },
+        {
+          "sales_cycle_days": 99,
+          "total_deals": 51,
+          "won_deals": 21,
+          "win_rate": 0.4117647058823529,
+          "loss_rate": 0.5882352941176471
+        },
+        {
+          "sales_cycle_days": 82,
+          "total_deals": 37,
+          "won_deals": 15,
+          "win_rate": 0.40540540540540543,
+          "loss_rate": 0.5945945945945945
+        },
+        {
+          "sales_cycle_days": 86,
+          "total_deals": 42,
+          "won_deals": 17,
+          "win_rate": 0.40476190476190477,
+          "loss_rate": 0.5952380952380952
+        },
+        {
+          "sales_cycle_days": 57,
+          "total_deals": 47,
+          "won_deals": 19,
+          "win_rate": 0.40425531914893614,
+          "loss_rate": 0.5957446808510638
+        },
+        {
+          "sales_cycle_days": 97,
+          "total_deals": 52,
+          "won_deals": 21,
+          "win_rate": 0.40384615384615385,
+          "loss_rate": 0.5961538461538461
+        },
+        {
+          "sales_cycle_days": 8,
+          "total_deals": 40,
+          "won_deals": 16,
+          "win_rate": 0.4,
+          "loss_rate": 0.6
+        },
+        {
+          "sales_cycle_days": 93,
+          "total_deals": 40,
+          "won_deals": 16,
+          "win_rate": 0.4,
+          "loss_rate": 0.6
+        },
+        {
+          "sales_cycle_days": 46,
+          "total_deals": 30,
+          "won_deals": 12,
+          "win_rate": 0.4,
+          "loss_rate": 0.6
+        },
+        {
+          "sales_cycle_days": 32,
+          "total_deals": 48,
+          "won_deals": 19,
+          "win_rate": 0.3958333333333333,
+          "loss_rate": 0.6041666666666667
+        },
+        {
+          "sales_cycle_days": 102,
+          "total_deals": 48,
+          "won_deals": 19,
+          "win_rate": 0.3958333333333333,
+          "loss_rate": 0.6041666666666667
+        },
+        {
+          "sales_cycle_days": 66,
+          "total_deals": 51,
+          "won_deals": 20,
+          "win_rate": 0.39215686274509803,
+          "loss_rate": 0.607843137254902
+        },
+        {
+          "sales_cycle_days": 40,
+          "total_deals": 64,
+          "won_deals": 25,
+          "win_rate": 0.390625,
+          "loss_rate": 0.609375
+        },
+        {
+          "sales_cycle_days": 91,
+          "total_deals": 41,
+          "won_deals": 16,
+          "win_rate": 0.3902439024390244,
+          "loss_rate": 0.6097560975609756
+        },
+        {
+          "sales_cycle_days": 17,
+          "total_deals": 34,
+          "won_deals": 13,
+          "win_rate": 0.38235294117647056,
+          "loss_rate": 0.6176470588235294
+        },
+        {
+          "sales_cycle_days": 90,
+          "total_deals": 42,
+          "won_deals": 16,
+          "win_rate": 0.38095238095238093,
+          "loss_rate": 0.6190476190476191
+        },
+        {
+          "sales_cycle_days": 39,
+          "total_deals": 42,
+          "won_deals": 16,
+          "win_rate": 0.38095238095238093,
+          "loss_rate": 0.6190476190476191
+        },
+        {
+          "sales_cycle_days": 64,
+          "total_deals": 58,
+          "won_deals": 22,
+          "win_rate": 0.3793103448275862,
+          "loss_rate": 0.6206896551724138
+        },
+        {
+          "sales_cycle_days": 98,
+          "total_deals": 45,
+          "won_deals": 17,
+          "win_rate": 0.37777777777777777,
+          "loss_rate": 0.6222222222222222
+        },
+        {
+          "sales_cycle_days": 14,
+          "total_deals": 40,
+          "won_deals": 15,
+          "win_rate": 0.375,
+          "loss_rate": 0.625
+        },
+        {
+          "sales_cycle_days": 101,
+          "total_deals": 48,
+          "won_deals": 18,
+          "win_rate": 0.375,
+          "loss_rate": 0.625
+        },
+        {
+          "sales_cycle_days": 112,
+          "total_deals": 51,
+          "won_deals": 19,
+          "win_rate": 0.37254901960784315,
+          "loss_rate": 0.6274509803921569
+        },
+        {
+          "sales_cycle_days": 68,
+          "total_deals": 46,
+          "won_deals": 17,
+          "win_rate": 0.3695652173913043,
+          "loss_rate": 0.6304347826086957
+        },
+        {
+          "sales_cycle_days": 88,
+          "total_deals": 38,
+          "won_deals": 14,
+          "win_rate": 0.3684210526315789,
+          "loss_rate": 0.631578947368421
+        },
+        {
+          "sales_cycle_days": 116,
+          "total_deals": 30,
+          "won_deals": 11,
+          "win_rate": 0.36666666666666664,
+          "loss_rate": 0.6333333333333333
+        },
+        {
+          "sales_cycle_days": 41,
+          "total_deals": 33,
+          "won_deals": 12,
+          "win_rate": 0.36363636363636365,
+          "loss_rate": 0.6363636363636364
+        },
+        {
+          "sales_cycle_days": 69,
+          "total_deals": 50,
+          "won_deals": 18,
+          "win_rate": 0.36,
+          "loss_rate": 0.64
+        },
+        {
+          "sales_cycle_days": 33,
+          "total_deals": 50,
+          "won_deals": 18,
+          "win_rate": 0.36,
+          "loss_rate": 0.64
+        },
+        {
+          "sales_cycle_days": 38,
+          "total_deals": 39,
+          "won_deals": 14,
+          "win_rate": 0.358974358974359,
+          "loss_rate": 0.641025641025641
+        },
+        {
+          "sales_cycle_days": 72,
+          "total_deals": 39,
+          "won_deals": 14,
+          "win_rate": 0.358974358974359,
+          "loss_rate": 0.641025641025641
+        },
+        {
+          "sales_cycle_days": 49,
+          "total_deals": 45,
+          "won_deals": 16,
+          "win_rate": 0.35555555555555557,
+          "loss_rate": 0.6444444444444444
+        },
+        {
+          "sales_cycle_days": 96,
+          "total_deals": 42,
+          "won_deals": 14,
+          "win_rate": 0.3333333333333333,
+          "loss_rate": 0.6666666666666667
+        },
+        {
+          "sales_cycle_days": 52,
+          "total_deals": 36,
+          "won_deals": 12,
+          "win_rate": 0.3333333333333333,
+          "loss_rate": 0.6666666666666667
+        },
+        {
+          "sales_cycle_days": 83,
+          "total_deals": 36,
+          "won_deals": 12,
+          "win_rate": 0.3333333333333333,
+          "loss_rate": 0.6666666666666667
+        },
+        {
+          "sales_cycle_days": 51,
+          "total_deals": 31,
+          "won_deals": 10,
+          "win_rate": 0.3225806451612903,
+          "loss_rate": 0.6774193548387097
+        },
+        {
+          "sales_cycle_days": 9,
+          "total_deals": 35,
+          "won_deals": 11,
+          "win_rate": 0.3142857142857143,
+          "loss_rate": 0.6857142857142857
+        },
+        {
+          "sales_cycle_days": 54,
+          "total_deals": 53,
+          "won_deals": 16,
+          "win_rate": 0.3018867924528302,
+          "loss_rate": 0.6981132075471699
+        },
+        {
+          "sales_cycle_days": 34,
+          "total_deals": 46,
+          "won_deals": 13,
+          "win_rate": 0.2826086956521739,
+          "loss_rate": 0.7173913043478262
+        },
+        {
+          "sales_cycle_days": 113,
+          "total_deals": 42,
+          "won_deals": 10,
+          "win_rate": 0.23809523809523808,
+          "loss_rate": 0.7619047619047619
+        }
+      ],
+      "impact_on_outcome": "high_negative",
+      "recommendation": "Critical: 113.0 shows 23.8% win rate vs 63.6% for 81.0. Immediate action required.",
+      "worst_performing_value": {
+        "value": 113.0,
+        "win_rate": 0.23809523809523808,
+        "deals": 42
+      },
+      "best_performing_value": {
+        "value": 81.0,
+        "win_rate": 0.6363636363636364,
+        "deals": 44
+      }
+    },
+    "sales_rep_id": {
+      "feature": "sales_rep_id",
+      "importance_score": 0.15821777871733153,
+      "win_rate_by_value": [
+        {
+          "sales_rep_id": "rep_21",
+          "total_deals": 208,
+          "won_deals": 106,
+          "win_rate": 0.5096153846153846,
+          "loss_rate": 0.4903846153846154
+        },
+        {
+          "sales_rep_id": "rep_12",
+          "total_deals": 180,
+          "won_deals": 87,
+          "win_rate": 0.48333333333333334,
+          "loss_rate": 0.5166666666666666
+        },
+        {
+          "sales_rep_id": "rep_8",
+          "total_deals": 187,
+          "won_deals": 90,
+          "win_rate": 0.48128342245989303,
+          "loss_rate": 0.518716577540107
+        },
+        {
+          "sales_rep_id": "rep_19",
+          "total_deals": 196,
+          "won_deals": 94,
+          "win_rate": 0.47959183673469385,
+          "loss_rate": 0.5204081632653061
+        },
+        {
+          "sales_rep_id": "rep_3",
+          "total_deals": 216,
+          "won_deals": 102,
+          "win_rate": 0.4722222222222222,
+          "loss_rate": 0.5277777777777778
+        },
+        {
+          "sales_rep_id": "rep_16",
+          "total_deals": 223,
+          "won_deals": 105,
+          "win_rate": 0.47085201793721976,
+          "loss_rate": 0.5291479820627802
+        },
+        {
+          "sales_rep_id": "rep_20",
+          "total_deals": 230,
+          "won_deals": 108,
+          "win_rate": 0.46956521739130436,
+          "loss_rate": 0.5304347826086957
+        },
+        {
+          "sales_rep_id": "rep_11",
+          "total_deals": 200,
+          "won_deals": 93,
+          "win_rate": 0.465,
+          "loss_rate": 0.5349999999999999
+        },
+        {
+          "sales_rep_id": "rep_2",
+          "total_deals": 221,
+          "won_deals": 102,
+          "win_rate": 0.46153846153846156,
+          "loss_rate": 0.5384615384615384
+        },
+        {
+          "sales_rep_id": "rep_4",
+          "total_deals": 203,
+          "won_deals": 93,
+          "win_rate": 0.458128078817734,
+          "loss_rate": 0.541871921182266
+        },
+        {
+          "sales_rep_id": "rep_5",
+          "total_deals": 201,
+          "won_deals": 92,
+          "win_rate": 0.4577114427860697,
+          "loss_rate": 0.5422885572139303
+        },
+        {
+          "sales_rep_id": "rep_1",
+          "total_deals": 211,
+          "won_deals": 96,
+          "win_rate": 0.4549763033175355,
+          "loss_rate": 0.5450236966824644
+        },
+        {
+          "sales_rep_id": "rep_25",
+          "total_deals": 205,
+          "won_deals": 93,
+          "win_rate": 0.45365853658536587,
+          "loss_rate": 0.5463414634146342
+        },
+        {
+          "sales_rep_id": "rep_24",
+          "total_deals": 203,
+          "won_deals": 91,
+          "win_rate": 0.4482758620689655,
+          "loss_rate": 0.5517241379310345
+        },
+        {
+          "sales_rep_id": "rep_9",
+          "total_deals": 186,
+          "won_deals": 83,
+          "win_rate": 0.44623655913978494,
+          "loss_rate": 0.553763440860215
+        },
+        {
+          "sales_rep_id": "rep_17",
+          "total_deals": 175,
+          "won_deals": 78,
+          "win_rate": 0.44571428571428573,
+          "loss_rate": 0.5542857142857143
+        },
+        {
+          "sales_rep_id": "rep_15",
+          "total_deals": 175,
+          "won_deals": 78,
+          "win_rate": 0.44571428571428573,
+          "loss_rate": 0.5542857142857143
+        },
+        {
+          "sales_rep_id": "rep_23",
+          "total_deals": 184,
+          "won_deals": 82,
+          "win_rate": 0.44565217391304346,
+          "loss_rate": 0.5543478260869565
+        },
+        {
+          "sales_rep_id": "rep_13",
+          "total_deals": 195,
+          "won_deals": 86,
+          "win_rate": 0.441025641025641,
+          "loss_rate": 0.558974358974359
+        },
+        {
+          "sales_rep_id": "rep_14",
+          "total_deals": 207,
+          "won_deals": 91,
+          "win_rate": 0.4396135265700483,
+          "loss_rate": 0.5603864734299517
+        },
+        {
+          "sales_rep_id": "rep_6",
+          "total_deals": 201,
+          "won_deals": 86,
+          "win_rate": 0.42786069651741293,
+          "loss_rate": 0.572139303482587
+        },
+        {
+          "sales_rep_id": "rep_10",
+          "total_deals": 191,
+          "won_deals": 81,
+          "win_rate": 0.42408376963350786,
+          "loss_rate": 0.5759162303664922
+        },
+        {
+          "sales_rep_id": "rep_7",
+          "total_deals": 204,
+          "won_deals": 85,
+          "win_rate": 0.4166666666666667,
+          "loss_rate": 0.5833333333333333
+        },
+        {
+          "sales_rep_id": "rep_18",
+          "total_deals": 186,
+          "won_deals": 76,
+          "win_rate": 0.40860215053763443,
+          "loss_rate": 0.5913978494623655
+        },
+        {
+          "sales_rep_id": "rep_22",
+          "total_deals": 212,
+          "won_deals": 85,
+          "win_rate": 0.4009433962264151,
+          "loss_rate": 0.5990566037735849
+        }
+      ],
+      "impact_on_outcome": "medium_negative",
+      "recommendation": "Significant: rep_22 underperforms by 10.9pp. Review and optimize.",
+      "worst_performing_value": {
+        "value": "rep_22",
+        "win_rate": 0.4009433962264151,
+        "deals": 212
+      },
+      "best_performing_value": {
+        "value": "rep_21",
+        "win_rate": 0.5096153846153846,
+        "deals": 208
+      }
+    },
+    "industry_region": {
+      "feature": "industry_region",
+      "importance_score": 0.09214036496510435,
+      "win_rate_by_value": {},
+      "impact_on_outcome": "unknown",
+      "recommendation": ""
+    },
+    "deal_stage": {
+      "feature": "deal_stage",
+      "importance_score": 0.06930595702446353,
+      "win_rate_by_value": [
+        {
+          "deal_stage": "Closed",
+          "total_deals": 997,
+          "won_deals": 466,
+          "win_rate": 0.4674022066198596,
+          "loss_rate": 0.5325977933801405
+        },
+        {
+          "deal_stage": "Negotiation",
+          "total_deals": 995,
+          "won_deals": 464,
+          "win_rate": 0.4663316582914573,
+          "loss_rate": 0.5336683417085427
+        },
+        {
+          "deal_stage": "Demo",
+          "total_deals": 1043,
+          "won_deals": 478,
+          "win_rate": 0.4582933844678811,
+          "loss_rate": 0.5417066155321189
+        },
+        {
+          "deal_stage": "Proposal",
+          "total_deals": 1009,
+          "won_deals": 451,
+          "win_rate": 0.44697720515361744,
+          "loss_rate": 0.5530227948463826
+        },
+        {
+          "deal_stage": "Qualified",
+          "total_deals": 956,
+          "won_deals": 404,
+          "win_rate": 0.4225941422594142,
+          "loss_rate": 0.5774058577405858
+        }
+      ],
+      "impact_on_outcome": "low_negative",
+      "recommendation": "Monitor: Qualified shows lower performance. Investigate root causes.",
+      "worst_performing_value": {
+        "value": "Qualified",
+        "win_rate": 0.4225941422594142,
+        "deals": 956
+      },
+      "best_performing_value": {
+        "value": "Closed",
+        "win_rate": 0.4674022066198596,
+        "deals": 997
+      }
+    },
+    "product_lead_source": {
+      "feature": "product_lead_source",
+      "importance_score": 0.05999148854726455,
+      "win_rate_by_value": {},
+      "impact_on_outcome": "unknown",
+      "recommendation": ""
+    },
+    "region": {
+      "feature": "region",
+      "importance_score": 0.03950453010189992,
+      "win_rate_by_value": [
+        {
+          "region": "India",
+          "total_deals": 1286,
+          "won_deals": 588,
+          "win_rate": 0.4572317262830482,
+          "loss_rate": 0.5427682737169518
+        },
+        {
+          "region": "Europe",
+          "total_deals": 1233,
+          "won_deals": 562,
+          "win_rate": 0.4557988645579886,
+          "loss_rate": 0.5442011354420113
+        },
+        {
+          "region": "APAC",
+          "total_deals": 1242,
+          "won_deals": 558,
+          "win_rate": 0.4492753623188406,
+          "loss_rate": 0.5507246376811594
+        },
+        {
+          "region": "North America",
+          "total_deals": 1239,
+          "won_deals": 555,
+          "win_rate": 0.44794188861985473,
+          "loss_rate": 0.5520581113801453
+        }
+      ],
+      "impact_on_outcome": "low_negative",
+      "recommendation": "Monitor: North America shows lower performance. Investigate root causes.",
+      "worst_performing_value": {
+        "value": "North America",
+        "win_rate": 0.44794188861985473,
+        "deals": 1239
+      },
+      "best_performing_value": {
+        "value": "India",
+        "win_rate": 0.4572317262830482,
+        "deals": 1286
+      }
+    },
+    "month": {
+      "feature": "month",
+      "importance_score": 0.030405888449540775,
+      "win_rate_by_value": {},
+      "impact_on_outcome": "unknown",
+      "recommendation": ""
+    },
+    "lead_source": {
+      "feature": "lead_source",
+      "importance_score": 0.019433864567696503,
+      "win_rate_by_value": [
+        {
+          "lead_source": "Inbound",
+          "total_deals": 1262,
+          "won_deals": 581,
+          "win_rate": 0.46038034865293187,
+          "loss_rate": 0.5396196513470681
+        },
+        {
+          "lead_source": "Referral",
+          "total_deals": 1252,
+          "won_deals": 570,
+          "win_rate": 0.45527156549520764,
+          "loss_rate": 0.5447284345047924
+        },
+        {
+          "lead_source": "Outbound",
+          "total_deals": 1246,
+          "won_deals": 567,
+          "win_rate": 0.4550561797752809,
+          "loss_rate": 0.5449438202247191
+        },
+        {
+          "lead_source": "Partner",
+          "total_deals": 1240,
+          "won_deals": 545,
+          "win_rate": 0.43951612903225806,
+          "loss_rate": 0.560483870967742
+        }
+      ],
+      "impact_on_outcome": "low_negative",
+      "recommendation": "Monitor: Partner shows lower performance. Investigate root causes.",
+      "worst_performing_value": {
+        "value": "Partner",
+        "win_rate": 0.43951612903225806,
+        "deals": 1240
+      },
+      "best_performing_value": {
+        "value": "Inbound",
+        "win_rate": 0.46038034865293187,
+        "deals": 1262
+      }
+    },
+    "industry": {
+      "feature": "industry",
+      "importance_score": 0.016258596590296083,
+      "win_rate_by_value": [
+        {
+          "industry": "FinTech",
+          "total_deals": 937,
+          "won_deals": 447,
+          "win_rate": 0.47705442902881534,
+          "loss_rate": 0.5229455709711847
+        },
+        {
+          "industry": "SaaS",
+          "total_deals": 1001,
+          "won_deals": 452,
+          "win_rate": 0.4515484515484515,
+          "loss_rate": 0.5484515484515484
+        },
+        {
+          "industry": "Ecommerce",
+          "total_deals": 1060,
+          "won_deals": 476,
+          "win_rate": 0.4490566037735849,
+          "loss_rate": 0.5509433962264151
+        },
+        {
+          "industry": "HealthTech",
+          "total_deals": 1010,
+          "won_deals": 450,
+          "win_rate": 0.44554455445544555,
+          "loss_rate": 0.5544554455445545
+        },
+        {
+          "industry": "EdTech",
+          "total_deals": 992,
+          "won_deals": 438,
+          "win_rate": 0.4415322580645161,
+          "loss_rate": 0.5584677419354839
+        }
+      ],
+      "impact_on_outcome": "low_negative",
+      "recommendation": "Monitor: EdTech shows lower performance. Investigate root causes.",
+      "worst_performing_value": {
+        "value": "EdTech",
+        "win_rate": 0.4415322580645161,
+        "deals": 992
+      },
+      "best_performing_value": {
+        "value": "FinTech",
+        "win_rate": 0.47705442902881534,
+        "deals": 937
+      }
+    },
+    "sales_cycle_category": {
+      "feature": "sales_cycle_category",
+      "importance_score": 0.013739769873429534,
+      "win_rate_by_value": [
+        {
+          "sales_cycle_category": "Fast",
+          "total_deals": 1029,
+          "won_deals": 505,
+          "win_rate": 0.49076773566569487,
+          "loss_rate": 0.5092322643343051
+        },
+        {
+          "sales_cycle_category": "Slow",
+          "total_deals": 1345,
+          "won_deals": 610,
+          "win_rate": 0.45353159851301117,
+          "loss_rate": 0.5464684014869888
+        },
+        {
+          "sales_cycle_category": "Very Slow",
+          "total_deals": 1315,
+          "won_deals": 582,
+          "win_rate": 0.44258555133079847,
+          "loss_rate": 0.5574144486692015
+        },
+        {
+          "sales_cycle_category": "Medium",
+          "total_deals": 1311,
+          "won_deals": 566,
+          "win_rate": 0.43173150266971777,
+          "loss_rate": 0.5682684973302823
+        }
+      ],
+      "impact_on_outcome": "low_negative",
+      "recommendation": "Monitor: Medium shows lower performance. Investigate root causes.",
+      "worst_performing_value": {
+        "value": "Medium",
+        "win_rate": 0.43173150266971777,
+        "deals": 1311
+      },
+      "best_performing_value": {
+        "value": "Fast",
+        "win_rate": 0.49076773566569487,
+        "deals": 1029
+      }
+    },
+    "quarter": {
+      "feature": "quarter",
+      "importance_score": 0.01098123824455193,
+      "win_rate_by_value": {},
+      "impact_on_outcome": "unknown",
+      "recommendation": ""
+    },
+    "product_type": {
+      "feature": "product_type",
+      "importance_score": 0.004764210087369992,
+      "win_rate_by_value": [
+        {
+          "product_type": "Core",
+          "total_deals": 1694,
+          "won_deals": 771,
+          "win_rate": 0.4551357733175915,
+          "loss_rate": 0.5448642266824085
+        },
+        {
+          "product_type": "Pro",
+          "total_deals": 1676,
+          "won_deals": 759,
+          "win_rate": 0.4528639618138425,
+          "loss_rate": 0.5471360381861575
+        },
+        {
+          "product_type": "Enterprise",
+          "total_deals": 1630,
+          "won_deals": 733,
+          "win_rate": 0.44969325153374234,
+          "loss_rate": 0.5503067484662576
+        }
+      ],
+      "impact_on_outcome": "low_negative",
+      "recommendation": "Monitor: Enterprise shows lower performance. Investigate root causes.",
+      "worst_performing_value": {
+        "value": "Enterprise",
+        "win_rate": 0.44969325153374234,
+        "deals": 1630
+      },
+      "best_performing_value": {
+        "value": "Core",
+        "win_rate": 0.4551357733175915,
+        "deals": 1694
+      }
+    },
+    "deal_size_category": {
+      "feature": "deal_size_category",
+      "importance_score": 0.0,
+      "win_rate_by_value": [
+        {
+          "deal_size_category": "Large",
+          "total_deals": 1042,
+          "won_deals": 489,
+          "win_rate": 0.4692898272552783,
+          "loss_rate": 0.5307101727447217
+        },
+        {
+          "deal_size_category": "Small",
+          "total_deals": 1911,
+          "won_deals": 858,
+          "win_rate": 0.4489795918367347,
+          "loss_rate": 0.5510204081632653
+        },
+        {
+          "deal_size_category": "Medium",
+          "total_deals": 2047,
+          "won_deals": 916,
+          "win_rate": 0.4474841231069858,
+          "loss_rate": 0.5525158768930142
+        }
+      ],
+      "impact_on_outcome": "low_negative",
+      "recommendation": "Monitor: Medium shows lower performance. Investigate root causes.",
+      "worst_performing_value": {
+        "value": "Medium",
+        "win_rate": 0.4474841231069858,
+        "deals": 2047
+      },
+      "best_performing_value": {
+        "value": "Large",
+        "win_rate": 0.4692898272552783,
+        "deals": 1042
+      }
+    }
+  },
+  "segment_level_analysis": {
+    "industry_region": {
+      "worst_segment": {
+        "industry": "EdTech",
+        "region": "APAC",
+        "win_rate": 0.4107883817427386,
+        "deals": 241
+      },
+      "best_segment": {
+        "industry": "FinTech",
+        "region": "North America",
+        "win_rate": 0.49361702127659574,
+        "deals": 235
+      },
+      "recommendation": "Focus on improving EdTech + APAC segment (WR: 41.1%)"
+    },
+    "product_type_lead_source": {
+      "worst_segment": {
+        "product_type": "Enterprise",
+        "lead_source": "Partner",
+        "win_rate": 0.39518072289156625,
+        "deals": 415
+      },
+      "best_segment": {
+        "product_type": "Pro",
+        "lead_source": "Partner",
+        "win_rate": 0.5,
+        "deals": 416
+      },
+      "recommendation": "Focus on improving Enterprise + Partner segment (WR: 39.5%)"
+    }
+  },
+  "temporal_analysis": {
+    "recent_periods": [
+      "2023-Q4",
+      "2024-Q1"
+    ],
+    "earlier_periods": [
+      "2023-Q1",
+      "2023-Q2",
+      "2023-Q3"
+    ],
+    "recent_win_rate": 0.4584599797365755,
+    "earlier_win_rate": 0.4487772637144746,
+    "win_rate_change": 0.009682716022100912,
+    "win_rate_change_pct": 2.1575772225977436,
+    "trend": "improving",
+    "feature_distribution_changes": {
+      "industry": 0.014638415729667426,
+      "region": 0.015772457680179403,
+      "product_type": 0.016477257888572572,
+      "lead_source": 0.023899590914539387
+    }
+  },
+  "top_contributors_to_decline": [
+    {
+      "feature": "sales_cycle_days",
+      "worst_value": 113.0,
+      "worst_win_rate": 0.23809523809523808,
+      "best_win_rate": 0.6363636363636364,
+      "impact_score": -0.08062115279114923,
+      "deals_affected": 42,
+      "reason": "113.0 has 23.8% win rate (vs 63.6% best)"
+    },
+    {
+      "feature": "sales_rep_id",
+      "worst_value": "rep_22",
+      "worst_win_rate": 0.4009433962264151,
+      "best_win_rate": 0.5096153846153846,
+      "impact_score": -0.017193840611698392,
+      "deals_affected": 212,
+      "reason": "rep_22 has 40.1% win rate (vs 51.0% best)"
+    },
+    {
+      "feature": "deal_stage",
+      "worst_value": "Qualified",
+      "worst_win_rate": 0.4225941422594142,
+      "best_win_rate": 0.4674022066198596,
+      "impact_score": -0.0031054657829144234,
+      "deals_affected": 956,
+      "reason": "Qualified has 42.3% win rate (vs 46.7% best)"
+    },
+    {
+      "feature": "industry",
+      "worst_value": "EdTech",
+      "worst_win_rate": 0.4415322580645161,
+      "best_win_rate": 0.47705442902881534,
+      "impact_score": -0.0005775406477200697,
+      "deals_affected": 992,
+      "reason": "EdTech has 44.2% win rate (vs 47.7% best)"
+    },
+    {
+      "feature": "lead_source",
+      "worst_value": "Partner",
+      "worst_win_rate": 0.43951612903225806,
+      "best_win_rate": 0.46038034865293187,
+      "impact_score": -0.0004054724184188509,
+      "deals_affected": 1240,
+      "reason": "Partner has 44.0% win rate (vs 46.0% best)"
+    },
+    {
+      "feature": "region",
+      "worst_value": "North America",
+      "worst_win_rate": 0.44794188861985473,
+      "best_win_rate": 0.4572317262830482,
+      "impact_score": -0.00036699067160738996,
+      "deals_affected": 1239,
+      "reason": "North America has 44.8% win rate (vs 45.7% best)"
+    }
+  ],
+  "actionable_recommendations": [
+    {
+      "priority": "HIGH",
+      "category": "Feature Optimization",
+      "issue": "sales_cycle_days = 113.0",
+      "impact": "Win rate 23.8% (vs 63.6% best)",
+      "action": "Immediate review of sales_cycle_days = 113.0 deals. Analyze why this segment underperforms.",
+      "expected_improvement": "Improving this segment to average could increase overall win rate by ~8.06pp"
+    },
+    {
+      "priority": "HIGH",
+      "category": "Segment Optimization",
+      "issue": "industry_region: EdTech + APAC",
+      "impact": "Win rate 41.1% with 241 deals",
+      "action": "Develop targeted strategy for industry_region segment. Review competitive positioning, pricing, and sales approach.",
+      "expected_improvement": "Improving this segment to 50% win rate would add ~12 more wins"
+    },
+    {
+      "priority": "HIGH",
+      "category": "Segment Optimization",
+      "issue": "product_type_lead_source: Enterprise + Partner",
+      "impact": "Win rate 39.5% with 415 deals",
+      "action": "Develop targeted strategy for product_type_lead_source segment. Review competitive positioning, pricing, and sales approach.",
+      "expected_improvement": "Improving this segment to 50% win rate would add ~21 more wins"
+    }
+  ]
+}

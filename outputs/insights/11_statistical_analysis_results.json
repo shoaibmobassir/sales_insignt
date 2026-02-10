@@ -1,0 +1,100 @@
+{
+  "categorical_tests": {
+    "industry": {
+      "chi2": 3.013287774624234,
+      "p_value": 0.5556041906475359,
+      "significant": "False"
+    },
+    "region": {
+      "chi2": 0.3262007550511997,
+      "p_value": 0.9550278084402241,
+      "significant": "False"
+    },
+    "product_type": {
+      "chi2": 0.10002540754913766,
+      "p_value": 0.9512173403732991,
+      "significant": "False"
+    },
+    "lead_source": {
+      "chi2": 1.2315445593635574,
+      "p_value": 0.7454489874705329,
+      "significant": "False"
+    },
+    "sales_rep_id": {
+      "chi2": 12.08098993607771,
+      "p_value": 0.9789802368824477,
+      "significant": "False"
+    },
+    "deal_stage": {
+      "chi2": 5.378369642401979,
+      "p_value": 0.2506295558283722,
+      "significant": "False"
+    },
+    "deal_size_category": {
+      "chi2": 1.4888688832020298,
+      "p_value": 0.47500286584822393,
+      "significant": "False"
+    },
+    "sales_cycle_category": {
+      "chi2": 8.891924035777196,
+      "p_value": 0.030762867202598205,
+      "significant": "True"
+    }
+  },
+  "continuous_tests": {
+    "deal_amount": {
+      "mean_won": 26773.874502872295,
+      "mean_lost": 25883.516989404456,
+      "difference": 890.3575134678395,
+      "t_statistic": 1.1317758501086403,
+      "p_value": 0.25778298114816955,
+      "significant": "False"
+    },
+    "sales_cycle_days": {
+      "mean_won": 63.17322138753867,
+      "mean_lost": 64.230179028133,
+      "difference": -1.0569576405943266,
+      "t_statistic": -1.1365807214021677,
+      "p_value": 0.25576809427494646,
+      "significant": "False"
+    }
+  },
+  "correlations": {
+    "deal_amount": {
+      "correlation": 0.016006878637398563,
+      "abs_correlation": 0.016006878637398563
+    },
+    "sales_cycle_days": {
+      "correlation": -0.016074817142954202,
+      "abs_correlation": 0.016074817142954202
+    },
+    "created_year": {
+      "correlation": -0.016263509738089762,
+      "abs_correlation": 0.016263509738089762
+    },
+    "created_quarter": {
+      "correlation": 0.034453018035537755,
+      "abs_correlation": 0.034453018035537755
+    },
+    "created_month": {
+      "correlation": 0.03443133987215274,
+      "abs_correlation": 0.03443133987215274
+    },
+    "days_to_close": {
+      "correlation": -0.016074817142954202,
+      "abs_correlation": 0.016074817142954202
+    },
+    "quarter": {
+      "correlation": 0.034453018035537755,
+      "abs_correlation": 0.034453018035537755
+    },
+    "month": {
+      "correlation": 0.03443133987215274,
+      "abs_correlation": 0.03443133987215274
+    },
+    "day_of_week": {
+      "correlation": -0.002222770279680839,
+      "abs_correlation": 0.002222770279680839
+    }
+  }
+}

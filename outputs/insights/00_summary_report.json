@@ -1,0 +1,49 @@
+{
+  "analysis_date": "2026-02-10T10:05:43.454427",
+  "data_summary": {
+    "total_deals": 5000,
+    "date_range": {
+      "start": "2023-01-01 00:00:00",
+      "end": "2024-03-26 00:00:00"
+    },
+    "overall_win_rate": 0.4526,
+    "win_rate_pct": 45.26
+  },
+  "key_insights": {
+    "top_declining_segment": {
+      "industry": "EdTech",
+      "region": "India",
+      "win_rate_change": -17.70817417876241
+    },
+    "pipeline_health_score": 50.55,
+    "stage_conversion_efficiency": 49.434636817454006,
+    "top_driver": "sales_cycle_days"
+  },
+  "model_performance": {
+    "logistic_regression_accuracy": 0.499,
+    "random_forest_accuracy": 0.508
+  },
+  "output_files": {
+    "insights": [
+      "09_pipeline_health_score.csv",
+      "14_actionable_insights.json",
+      "10_stage_conversion_efficiency.json",
+      "02_quarterly_win_rates.csv",
+      "11_statistical_analysis_results.json",
+      "03_win_rate_by_region.csv",
+      "01_data_quality_summary.json",
+      "08_rep_performance_comparison.csv",
+      "04_sales_rep_performance.csv",
+      "12_model_performance.json",
+      "03_win_rate_by_industry.csv",
+      "06_segment_performance_comparison.csv",
+      "03_win_rate_by_product_type.csv",
+      "13_feature_importance.csv",
+      "07_sales_cycle_by_quarter.csv",
+      "03_win_rate_by_lead_source.csv",
+      "05_deal_velocity_metrics.json"
+    ],
+    "visualizations": [],
+    "models": []
+  }
+}

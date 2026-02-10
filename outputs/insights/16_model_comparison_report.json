@@ -1,0 +1,99 @@
+{
+  "comparison_date": "2026-02-10T11:25:45.657233",
+  "best_model": "Decision Tree",
+  "best_model_metrics": {
+    "accuracy": 0.526,
+    "roc_auc": 0.5162152781981589,
+    "precision": 0.46464646464646464,
+    "recall": 0.304635761589404,
+    "f1_score": 0.368,
+    "cv_mean": 0.49765571785362905,
+    "cv_std": 0.009936085029716407
+  },
+  "all_model_results": {
+    "Logistic Regression": {
+      "accuracy": 0.499,
+      "roc_auc": 0.5064267870907337,
+      "precision": 0.4540229885057471,
+      "recall": 0.5231788079470199,
+      "f1_score": 0.48615384615384616,
+      "cv_mean": 0.5141060571659225,
+      "cv_std": 0.019017400212425414
+    },
+    "Random Forest": {
+      "accuracy": 0.508,
+      "roc_auc": 0.5033475792098987,
+      "precision": 0.45255474452554745,
+      "recall": 0.4105960264900662,
+      "f1_score": 0.4305555555555556,
+      "cv_mean": 0.48798027195438837,
+      "cv_std": 0.022517630638487364
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.512,
+      "roc_auc": 0.4951067633610583,
+      "precision": 0.43859649122807015,
+      "recall": 0.27593818984547464,
+      "f1_score": 0.33875338753387535,
+      "cv_mean": 0.48106536491838847,
+      "cv_std": 0.012274083831389636
+    },
+    "AdaBoost": {
+      "accuracy": 0.546,
+      "roc_auc": 0.5030610474149586,
+      "precision": 0.4943820224719101,
+      "recall": 0.09713024282560706,
+      "f1_score": 0.16236162361623616,
+      "cv_mean": 0.4995137364716567,
+      "cv_std": 0.004902596265384835
+    },
+    "Decision Tree": {
+      "accuracy": 0.526,
+      "roc_auc": 0.5162152781981589,
+      "precision": 0.46464646464646464,
+      "recall": 0.304635761589404,
+      "f1_score": 0.368,
+      "cv_mean": 0.49765571785362905,
+      "cv_std": 0.009936085029716407
+    },
+    "Naive Bayes": {
+      "accuracy": 0.521,
+      "roc_auc": 0.5070805638622873,
+      "precision": 0.4398148148148148,
+      "recall": 0.2097130242825607,
+      "f1_score": 0.28400597907324365,
+      "cv_mean": 0.5134804107066273,
+      "cv_std": 0.01844674643264364
+    },
+    "SVM": {
+      "accuracy": 0.508,
+      "roc_auc": 0.5035332195277471,
+      "precision": 0.4621359223300971,
+      "recall": 0.5253863134657837,
+      "f1_score": 0.49173553719008267,
+      "cv_mean": 0.49470597139181105,
+      "cv_std": 0.012987810474003315
+    },
+    "XGBoost": {
+      "accuracy": 0.514,
+      "roc_auc": 0.5082630119738004,
+      "precision": 0.4440677966101695,
+      "recall": 0.2891832229580574,
+      "f1_score": 0.3502673796791444,
+      "cv_mean": 0.4926322561114055,
+      "cv_std": 0.014704008093028898
+    }
+  },
+  "recommendations": {
+    "best_overall": "Decision Tree",
+    "best_accuracy": "AdaBoost",
+    "best_roc_auc": "Decision Tree",
+    "most_stable": "AdaBoost"
+  },
+  "summary": {
+    "total_models_tested": 8,
+    "best_accuracy": 0.546,
+    "best_roc_auc": 0.5162152781981589,
+    "average_roc_auc": 0.5053792813298303
+  }
+}

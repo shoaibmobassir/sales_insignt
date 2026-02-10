@@ -1,0 +1,7 @@
+{
+  "Qualified_to_Demo": 0.5217608804402201,
+  "Demo_to_Proposal": 0.49171539961013644,
+  "Proposal_to_Negotiation": 0.49650698602794413,
+  "Negotiation_to_Closed": 0.4674022066198596,
+  "overall": 0.49434636817454003
+}
